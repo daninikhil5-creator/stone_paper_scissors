@@ -1,0 +1,10 @@
+
+your's score is 0
+computer's score is 0
+
+your's score is 0
+computer's score is 1
+
+your's score is 0
+computer's score is 1
+
